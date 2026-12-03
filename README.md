@@ -463,9 +463,9 @@ PhonePe-Digital-Payments-Analytics/
 
 **Vedant Arora**
 
-B.Tech Student | Aspiring Data Analyst
+B.Tech Grad | Data Analyst
 
-Technical Interests: Python, SQL, Power BI, Data Analytics and Business Intelligence.
+Technical Focus: Python, SQL, Power BI, Data Analytics and Business Intelligence.
 
 - GitHub: [Vedant-Ar](https://github.com/Vedant-Ar)
 
@@ -473,8 +473,8 @@ Technical Interests: Python, SQL, Power BI, Data Analytics and Business Intellig
 
 ## 13. Acknowledgement
 
+**PhonePe Digital Payments Analytics**
 This project uses PhonePe Pulse data for educational and analytical purposes.
-
 The analysis demonstrates the practical application of Python and Power BI in transforming raw digital payment data into meaningful insights, interactive visualizations, and business-oriented recommendations.
 
 If you find this project useful, feel free to ⭐ the repository!
